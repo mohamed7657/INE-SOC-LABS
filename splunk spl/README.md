@@ -121,6 +121,4 @@ Language Search Processing Language (SPL)
 ### 
 ![Code Injection](7.jpg)
 
-### 
-![Result](8.jpg)
 
